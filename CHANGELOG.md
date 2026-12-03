@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.2] - 2026-12-03
+
+- Synchronize contribution documentation, development dependencies, CI and release metadata.
+- Preserve compiled CLI bytes and document the historical CLI version literal; no runtime behavior changes.
+
 ## 1.1.0 — 2026-10-31
 
 - Corrigida avaliação de autenticação com uma requisição anônima mesmo quando um token é fornecido.
